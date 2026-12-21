@@ -1,0 +1,13 @@
+node_modules/
+dist/
+artifacts/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.crx
+.playwright-mcp/
+.playwright-cli/
+memory/
